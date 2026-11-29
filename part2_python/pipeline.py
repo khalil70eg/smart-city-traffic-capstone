@@ -30,7 +30,7 @@ NUMERICAL_COLUMNS = ["temp", "rain_1h", "snow_1h", "clouds_all", "traffic_volume
 # Task 1: Data Pipeline construction ( with logging and initial inspection)
 # 1.1 Load the raw CSV data
 #-------------------------------------------------------------------------
-"""load the raw csv file, use eception handling with try-except block 
+"""load the raw csv file, use exception handling with try-except block 
 to handle file I/O and parsing errors and do not use bare except: statements."""
 def load_data(file_path: str) -> pd.DataFrame:
     """Load data from a CSV file with exception handling."""
@@ -118,12 +118,12 @@ def clean_data(df: pd.DataFrame) -> pd.DataFrame:
 
     # Detect and handle outliers and log any replacements
     for col in df.select_dtypes(include='number').columns:
-        if col == 'temperature':
+        if col == 'temp':
             num_outliers = (df[col] <= 0).sum()
             if num_outliers > 0:
                 logger.warning("Replacing %d outliers in column %s with median.", num_outliers, col)
             df.loc[df[col] <= 0, col] = df[col].median()
-        if col == 'rainfall':
+        if col == 'rain_1h':
             num_outliers = (df[col] > 9000).sum()
             if num_outliers > 0:
                 logger.warning("Replacing %d outliers in column %s with median.", num_outliers, col)
