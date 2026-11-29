@@ -1,0 +1,95 @@
+﻿=== python traffic_cli.py at 2017-05-18
+2026-11-29 20:53:00,032 [INFO] Command invoked: at {'when': '2017-05-18'}
+Date: 2017-05-18  (42 hourly records)
+Average traffic volume: 3,359
+Busiest hour: 07:00 (6,530)
+Quietest hour: 02:00 (278)
+Weather: clear, clouds, drizzle, mist, rain
+Congestion: High=20, Low=15, Medium=7
+exit code: 0
+
+=== python traffic_cli.py at "2017-05-18 08:00"
+2026-11-29 20:53:01,793 [INFO] Command invoked: at {'when': '2017-05-18 08:00'}
+          date_time  traffic_volume congestion_level weather_main     weather_description  temp_celsius  rain_1h  snow_1h holiday
+2017-05-18 08:00:00            6156             High         rain           moderate rain           8.7      0.0      0.0     NaN
+2017-05-18 08:00:00            6156             High      drizzle light intensity drizzle           8.7      0.0      0.0     NaN
+2017-05-18 08:00:00            6156             High         mist                    mist           8.7      0.0      0.0     NaN
+exit code: 0
+
+=== python traffic_cli.py at 2017-13-45
+2026-11-29 20:53:03,464 [INFO] Command invoked: at {'when': '2017-13-45'}
+2026-11-29 20:53:03,843 [ERROR] Invalid date/time '2017-13-45'. Use YYYY-MM-DD or 'YYYY-MM-DD HH:MM'.
+exit code: 2
+
+=== python traffic_cli.py at 1999-01-01
+2026-11-29 20:53:05,165 [INFO] Command invoked: at {'when': '1999-01-01'}
+2026-11-29 20:53:05,591 [WARNING] No records for 1999-01-01 (data covers 2012-10-02 to 2018-09-30).
+exit code: 0
+
+=== python traffic_cli.py peaks --top 3
+2026-11-29 20:53:06,857 [INFO] Command invoked: peaks {'top': 3}
+Top 3 high-traffic hours (average vehicles/hour):
+     period  avg_traffic  high_congestion_pct
+16:00-16:59      5,663.8                 77.2
+17:00-17:59      5,310.1                 72.2
+15:00-15:59      5,240.5                 76.5
+exit code: 0
+
+=== python traffic_cli.py compare --top 3
+2026-11-29 20:53:08,523 [INFO] Command invoked: compare {'top': 3}
+Weekday vs weekend traffic volume:
+day_type  count    mean  median  max
+ Weekday  34487 3,533.3 4,094.0 7280
+ Weekend  13700 2,570.7 2,674.0 6645
+
+Hours with the largest weekday/weekend gap (top 3):
+ hour  Weekday  Weekend  difference
+    7  6,030.4  1,589.4     4,441.0
+    6  5,366.0  1,089.1     4,276.9
+    8  5,503.5  2,338.6     3,164.9
+exit code: 0
+
+=== python traffic_cli.py recommend --day weekday --top 3
+2026-11-29 20:53:10,356 [INFO] Command invoked: recommend {'day': 'weekday', 'top': 3, 'from_hour': 6, 'to_hour': 22}
+Recommended travel periods (weekday, 06:00-22:59, lowest average traffic first):
+     period  avg_traffic
+22:00-22:59      2,125.9
+21:00-21:59      2,673.0
+20:00-20:59      2,842.4
+exit code: 0
+
+=== python traffic_cli.py weather
+2026-11-29 20:53:12,037 [INFO] Command invoked: weather {'condition': None}
+weather_main  records  avg_traffic  avg_temp_c  avg_rain_mm  high_congestion_pct
+      clouds    15158      3,618.0         8.3          0.0                 39.1
+        haze     1360      3,502.1         2.7          0.0                 36.8
+        rain     5672      3,317.9        13.8          0.5                 34.8
+     drizzle     1820      3,292.2        10.6          0.2                 34.0
+       smoke       20      3,237.7        17.8          0.5                 25.0
+       clear    13384      3,055.6         8.6          0.0                 29.8
+        snow     2875      3,016.3        -5.2          0.0                 26.8
+thunderstorm     1033      2,999.4        19.6          1.2                 26.8
+        mist     5949      2,933.3         6.3          0.2                 29.5
+         fog      912      2,703.7         6.3          0.1                 26.8
+      squall        4      2,061.8        19.2          3.5                  0.0
+exit code: 0
+
+=== python traffic_cli.py weather --condition foo
+2026-11-29 20:53:13,709 [INFO] Command invoked: weather {'condition': 'foo'}
+2026-11-29 20:53:14,083 [ERROR] Unknown weather condition 'foo'. Choose from: clear, clouds, drizzle, fog, haze, mist, rain, smoke, snow, squall, thunderstorm.
+exit code: 2
+
+=== python traffic_cli.py weather --condition rain
+2026-11-29 20:53:15,331 [INFO] Command invoked: weather {'condition': 'rain'}
+weather_main  records  avg_traffic  avg_temp_c  avg_rain_mm  high_congestion_pct
+        rain     5672      3,317.9        13.8          0.5                 34.8
+exit code: 0
+
+=== python traffic_cli.py bogus
+2026-11-29 20:53:16,957 [ERROR] Invalid command line: argument command: invalid choice: 'bogus' (choose from 'at', 'peaks', 'compare', 'recommend', 'weather') (run with --help for usage)
+exit code: 2
+
+=== python traffic_cli.py peaks --top x
+2026-11-29 20:53:18,223 [ERROR] Invalid command line: argument --top: 'x' is not a whole number (run with --help for usage)
+exit code: 2
+
