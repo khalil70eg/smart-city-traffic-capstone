@@ -1,0 +1,47 @@
+2026-11-27 22:51:06,589 [INFO] Column temp has 2 missing values; imputing by month.
+2026-11-27 22:51:06,599 [WARNING] Imputed 1 missing value(s) in column temp for month 1 using monthly mean 15.00.
+2026-11-27 22:51:06,601 [WARNING] Imputed 1 missing value(s) in column temp for month 7 using monthly mean 150.00.
+2026-11-27 22:51:06,617 [ERROR] No valid values available for column temp in month 3; cannot calculate a monthly mean for imputation.
+2026-11-27 22:51:06,623 [ERROR] Date column date_time not found; cannot perform monthly imputation.
+2026-11-27 22:51:40,513 [INFO] Loading data from ..\raw data\Metro_Interstate_Traffic_Volume.csv
+2026-11-27 22:51:40,727 [INFO] Data loaded successfully: 48204 rows, 9 columns.
+2026-11-27 22:51:41,038 [INFO] Missing values per column:
+holiday    48143
+2026-11-27 22:51:41,039 [INFO] All expected columns are present.
+2026-11-27 22:51:41,223 [WARNING] Column holiday could not be parsed as datetime.
+2026-11-27 22:51:41,237 [WARNING] Column weather_main could not be parsed as datetime.
+2026-11-27 22:51:41,252 [WARNING] Column weather_description could not be parsed as datetime.
+2026-11-27 22:51:41,389 [WARNING] Removing 17 duplicate rows.
+2026-11-27 22:51:41,486 [INFO] Column temp has 964 missing values; imputing by month.
+2026-11-27 22:51:41,492 [WARNING] Imputed 81 missing value(s) in column temp for month 1 using monthly mean 264.98.
+2026-11-27 22:51:41,495 [WARNING] Imputed 70 missing value(s) in column temp for month 2 using monthly mean 265.66.
+2026-11-27 22:51:41,497 [WARNING] Imputed 75 missing value(s) in column temp for month 3 using monthly mean 272.78.
+2026-11-27 22:51:41,500 [WARNING] Imputed 86 missing value(s) in column temp for month 4 using monthly mean 278.72.
+2026-11-27 22:51:41,508 [WARNING] Imputed 89 missing value(s) in column temp for month 5 using monthly mean 288.17.
+2026-11-27 22:51:41,511 [WARNING] Imputed 75 missing value(s) in column temp for month 6 using monthly mean 293.34.
+2026-11-27 22:51:41,513 [WARNING] Imputed 96 missing value(s) in column temp for month 7 using monthly mean 295.26.
+2026-11-27 22:51:41,516 [WARNING] Imputed 88 missing value(s) in column temp for month 8 using monthly mean 293.61.
+2026-11-27 22:51:41,521 [WARNING] Imputed 77 missing value(s) in column temp for month 9 using monthly mean 291.21.
+2026-11-27 22:51:41,529 [WARNING] Imputed 70 missing value(s) in column temp for month 10 using monthly mean 282.97.
+2026-11-27 22:51:41,534 [WARNING] Imputed 74 missing value(s) in column temp for month 11 using monthly mean 275.81.
+2026-11-27 22:51:41,538 [WARNING] Imputed 83 missing value(s) in column temp for month 12 using monthly mean 267.10.
+2026-11-27 23:11:58,570 [INFO] Loading data from ..\raw data\Metro_Interstate_Traffic_Volume.csv
+2026-11-27 23:11:58,700 [INFO] Data loaded successfully: 48204 rows, 9 columns.
+2026-11-27 23:11:58,728 [INFO] Missing values per column:
+holiday    48143
+2026-11-27 23:11:58,728 [INFO] All expected columns are present.
+2026-11-27 23:11:58,853 [WARNING] Column holiday could not be parsed as datetime.
+2026-11-27 23:11:58,859 [WARNING] Column weather_main could not be parsed as datetime.
+2026-11-27 23:11:58,865 [WARNING] Column weather_description could not be parsed as datetime.
+2026-11-27 23:11:59,040 [WARNING] Removing 17 duplicate rows.
+2026-11-28 15:57:41,168 [INFO] Loading data from D:\AI.ML.Daata Science\GitHub\smart-city-traffic-capstone\raw data\Metro_Interstate_Traffic_Volume.csv
+2026-11-28 15:57:41,473 [INFO] Data loaded successfully: 48204 rows, 9 columns.
+2026-11-28 15:57:41,517 [INFO] Missing values per column:
+holiday    48143
+2026-11-28 15:57:41,517 [INFO] All expected columns are present.
+2026-11-28 15:57:41,843 [WARNING] Column holiday could not be parsed as datetime.
+2026-11-28 15:57:41,858 [WARNING] Column weather_main could not be parsed as datetime.
+2026-11-28 15:57:41,877 [WARNING] Column weather_description could not be parsed as datetime.
+2026-11-28 15:57:42,187 [WARNING] Removing 17 duplicate rows.
+2026-11-28 15:57:42,321 [WARNING] Replacing 10 outliers in column temp with median.
+2026-11-28 15:57:42,334 [WARNING] Replacing 1 outliers in column rain_1h with median.
