@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/AI.ML.Daata%20Science/GitHub/smart-city-traffic-capstone/part3_machine_learning/mlruns/461189059946758919/847305a1a01a44828223897b4f88a3b3/artifacts
+end_time: 1796029301184
+entry_point_name: ''
+experiment_id: '461189059946758919'
+lifecycle_stage: active
+run_id: 847305a1a01a44828223897b4f88a3b3
+run_name: Gradient Boosting (HistGB)
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796029301068
+status: 3
+tags: []
+user_id: Mohamed Khalil

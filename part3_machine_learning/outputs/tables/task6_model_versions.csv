@@ -1,0 +1,7 @@
+registered_model,version_label,mlflow_version,algorithm,run_id,selection_score,val_mae,val_rmse,val_r2,test_mae,test_rmse,test_r2,is_champion,val_accuracy,val_precision,val_recall,val_f1,val_roc_auc,test_accuracy,test_precision,test_recall,test_f1,test_roc_auc
+traffic_volume_regressor,v1,1,linear_regression,59f890ce4ca244f0aa1edac8ac36e892,-638.098732876188,638.0987,856.6472,0.8139,637.1917,854.0494,0.8121,False,,,,,,,,,,
+traffic_volume_regressor,v2,2,random_forest,ef0da8ce13264c0095b2bb196bbb0837,-210.12787963425035,210.1279,330.3335,0.9723,237.1109,403.997,0.9579,True,,,,,,,,,,
+traffic_volume_regressor,v3,3,tuned_hist_gradient_boosting,f46e26033a3d474ca8440094ef8f72e6,-210.73080051334773,210.7308,320.8033,0.9739,237.2579,397.752,0.9592,False,,,,,,,,,,
+traffic_risk_classifier,v1,1,logistic_regression,7cc6be14e1614b2d8cf4433d6b0af626,0.8418079096045198,,,,,,,False,0.977,0.7322,0.99,0.8418,0.9984,0.9596,0.7197,0.9891,0.8332,0.995
+traffic_risk_classifier,v2,2,random_forest,9e3c81eb9e5f4fa3bd3e0ca98ad555e9,0.9686985172981878,,,,,,,False,0.9961,0.9608,0.9767,0.9687,0.9997,0.9852,0.8831,0.9855,0.9315,0.9975
+traffic_risk_classifier,v3,3,tuned_hist_gradient_boosting,cc4686dc397a4b3ca5ec56a8433e9f91,0.9704918032786886,,,,,,,True,0.9963,0.9579,0.9834,0.9705,0.9997,0.9841,0.8795,0.9783,0.9262,0.9977

@@ -1,0 +1,54 @@
+artifact_path: file:///D:/AI.ML.Daata%20Science/GitHub/smart-city-traffic-capstone/part3_machine_learning/mlruns/985437556446189044/models/m-3b0ce95c813d4d66818d12ee3c8283fb/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.9.4
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.6.1
+is_signature_from_type_hint: false
+mlflow_version: 3.1.4
+model_id: m-3b0ce95c813d4d66818d12ee3c8283fb
+model_size_bytes: 1445268
+model_uuid: m-3b0ce95c813d4d66818d12ee3c8283fb
+prompts: null
+run_id: f46e26033a3d474ca8440094ef8f72e6
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "double", "name": "hour", "required": true}, {"type": "double",
+    "name": "day_of_week", "required": true}, {"type": "double", "name": "month",
+    "required": true}, {"type": "double", "name": "is_weekend", "required": true},
+    {"type": "double", "name": "is_rush_hour", "required": true}, {"type": "double",
+    "name": "hour_sin", "required": true}, {"type": "double", "name": "hour_cos",
+    "required": true}, {"type": "double", "name": "dow_sin", "required": true}, {"type":
+    "double", "name": "dow_cos", "required": true}, {"type": "double", "name": "month_sin",
+    "required": true}, {"type": "double", "name": "month_cos", "required": true},
+    {"type": "double", "name": "is_holiday", "required": true}, {"type": "double",
+    "name": "temp_c", "required": true}, {"type": "double", "name": "rain_1h", "required":
+    true}, {"type": "double", "name": "snow_1h", "required": true}, {"type": "double",
+    "name": "clouds_all", "required": true}, {"type": "double", "name": "weather_severity",
+    "required": true}, {"type": "double", "name": "is_low_visibility", "required":
+    true}, {"type": "double", "name": "weather_Clear", "required": true}, {"type":
+    "double", "name": "weather_Clouds", "required": true}, {"type": "double", "name":
+    "weather_Drizzle", "required": true}, {"type": "double", "name": "weather_Fog",
+    "required": true}, {"type": "double", "name": "weather_Haze", "required": true},
+    {"type": "double", "name": "weather_Mist", "required": true}, {"type": "double",
+    "name": "weather_Rain", "required": true}, {"type": "double", "name": "weather_Smoke",
+    "required": true}, {"type": "double", "name": "weather_Snow", "required": true},
+    {"type": "double", "name": "weather_Squall", "required": true}, {"type": "double",
+    "name": "weather_Thunderstorm", "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-11-30 09:05:41.005945'

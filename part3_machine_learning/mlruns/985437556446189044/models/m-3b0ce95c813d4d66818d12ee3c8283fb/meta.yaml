@@ -1,0 +1,10 @@
+artifact_location: file:///D:/AI.ML.Daata%20Science/GitHub/smart-city-traffic-capstone/part3_machine_learning/mlruns/985437556446189044/models/m-3b0ce95c813d4d66818d12ee3c8283fb/artifacts
+creation_timestamp: 1796029540881
+experiment_id: '985437556446189044'
+last_updated_timestamp: 1796029546527
+model_id: m-3b0ce95c813d4d66818d12ee3c8283fb
+model_type: null
+name: model
+source_run_id: f46e26033a3d474ca8440094ef8f72e6
+status: 2
+status_message: null

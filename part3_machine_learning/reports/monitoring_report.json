@@ -1,0 +1,235 @@
+{
+  "generated_utc": "2026-11-30T10:59:49+00:00",
+  "model": "traffic_volume_regressor v2",
+  "reference_mae": 210.1279,
+  "thresholds": {
+    "psi_alert": 0.25,
+    "psi_watch": 0.1,
+    "mae_ratio_alert": 1.25
+  },
+  "overall_status": "PASS / Normal",
+  "alert_drills_detected": true,
+  "batches": [
+    {
+      "batch": "holdout_year",
+      "description": "Real hold-out year (Oct 2017 - Sep 2018), no manipulation",
+      "rows": 8115,
+      "status": "PASS / Normal",
+      "reasons": [],
+      "notes": [
+        "single-feature drift (watch only): clouds_all"
+      ],
+      "mae": 237.1,
+      "mae_ratio_vs_reference": 1.128,
+      "mean_error_bias": -13.9,
+      "r2": 0.9579,
+      "max_psi": 0.2914,
+      "feature_drift": [
+        {
+          "feature": "temp_c",
+          "psi": 0.1092,
+          "ks_statistic": 0.1035,
+          "ks_pvalue": 5.563860893710407e-61,
+          "status": "WATCH"
+        },
+        {
+          "feature": "rain_1h",
+          "psi": 0.0,
+          "ks_statistic": 0.0105,
+          "ks_pvalue": 0.46383057646111736,
+          "status": "OK"
+        },
+        {
+          "feature": "snow_1h",
+          "psi": 0.0002,
+          "ks_statistic": 0.001,
+          "ks_pvalue": 1.0,
+          "status": "OK"
+        },
+        {
+          "feature": "clouds_all",
+          "psi": 0.2914,
+          "ks_statistic": 0.0677,
+          "ks_pvalue": 2.3817270091542006e-26,
+          "status": "ALERT"
+        },
+        {
+          "feature": "weather_severity",
+          "psi": 0.0391,
+          "ks_statistic": 0.0471,
+          "ks_pvalue": 5.889728439446065e-13,
+          "status": "OK"
+        },
+        {
+          "feature": "hour",
+          "psi": 0.0002,
+          "ks_statistic": 0.0036,
+          "ks_pvalue": 0.9999953377548626,
+          "status": "OK"
+        },
+        {
+          "feature": "is_weekend",
+          "psi": 0.0001,
+          "ks_statistic": 0.0032,
+          "ks_pvalue": 0.9999998828148957,
+          "status": "OK"
+        },
+        {
+          "feature": "is_holiday",
+          "psi": 0.0,
+          "ks_statistic": 0.0002,
+          "ks_pvalue": 1.0,
+          "status": "OK"
+        }
+      ]
+    },
+    {
+      "batch": "covariate_drift",
+      "description": "Simulated: +10 C temperatures and 35% of hours snowing",
+      "rows": 8115,
+      "status": "ALERT / Requires investigation",
+      "reasons": [
+        "feature drift: temp_c, snow_1h, clouds_all, weather_severity"
+      ],
+      "notes": [],
+      "mae": 242.7,
+      "mae_ratio_vs_reference": 1.155,
+      "mean_error_bias": 1.6,
+      "r2": 0.9561,
+      "max_psi": 3.0578,
+      "feature_drift": [
+        {
+          "feature": "temp_c",
+          "psi": 0.8096,
+          "ks_statistic": 0.3126,
+          "ks_pvalue": 0.0,
+          "status": "ALERT"
+        },
+        {
+          "feature": "rain_1h",
+          "psi": 0.0,
+          "ks_statistic": 0.0105,
+          "ks_pvalue": 0.46383057646111736,
+          "status": "OK"
+        },
+        {
+          "feature": "snow_1h",
+          "psi": 3.0578,
+          "ks_statistic": 0.355,
+          "ks_pvalue": 0.0,
+          "status": "ALERT"
+        },
+        {
+          "feature": "clouds_all",
+          "psi": 0.2914,
+          "ks_statistic": 0.0677,
+          "ks_pvalue": 2.3817270091542006e-26,
+          "status": "ALERT"
+        },
+        {
+          "feature": "weather_severity",
+          "psi": 0.7742,
+          "ks_statistic": 0.3479,
+          "ks_pvalue": 0.0,
+          "status": "ALERT"
+        },
+        {
+          "feature": "hour",
+          "psi": 0.0002,
+          "ks_statistic": 0.0036,
+          "ks_pvalue": 0.9999953377548626,
+          "status": "OK"
+        },
+        {
+          "feature": "is_weekend",
+          "psi": 0.0001,
+          "ks_statistic": 0.0032,
+          "ks_pvalue": 0.9999998828148957,
+          "status": "OK"
+        },
+        {
+          "feature": "is_holiday",
+          "psi": 0.0,
+          "ks_statistic": 0.0002,
+          "ks_pvalue": 1.0,
+          "status": "OK"
+        }
+      ]
+    },
+    {
+      "batch": "concept_drift",
+      "description": "Simulated: same inputs, actual traffic 25% lower",
+      "rows": 8115,
+      "status": "ALERT / Requires investigation",
+      "reasons": [
+        "prediction error drift: MAE 824 is 3.92x the reference MAE 210"
+      ],
+      "notes": [
+        "single-feature drift (watch only): clouds_all"
+      ],
+      "mae": 823.6,
+      "mae_ratio_vs_reference": 3.919,
+      "mean_error_bias": 813.5,
+      "r2": 0.546,
+      "max_psi": 0.2914,
+      "feature_drift": [
+        {
+          "feature": "temp_c",
+          "psi": 0.1092,
+          "ks_statistic": 0.1035,
+          "ks_pvalue": 5.563860893710407e-61,
+          "status": "WATCH"
+        },
+        {
+          "feature": "rain_1h",
+          "psi": 0.0,
+          "ks_statistic": 0.0105,
+          "ks_pvalue": 0.46383057646111736,
+          "status": "OK"
+        },
+        {
+          "feature": "snow_1h",
+          "psi": 0.0002,
+          "ks_statistic": 0.001,
+          "ks_pvalue": 1.0,
+          "status": "OK"
+        },
+        {
+          "feature": "clouds_all",
+          "psi": 0.2914,
+          "ks_statistic": 0.0677,
+          "ks_pvalue": 2.3817270091542006e-26,
+          "status": "ALERT"
+        },
+        {
+          "feature": "weather_severity",
+          "psi": 0.0391,
+          "ks_statistic": 0.0471,
+          "ks_pvalue": 5.889728439446065e-13,
+          "status": "OK"
+        },
+        {
+          "feature": "hour",
+          "psi": 0.0002,
+          "ks_statistic": 0.0036,
+          "ks_pvalue": 0.9999953377548626,
+          "status": "OK"
+        },
+        {
+          "feature": "is_weekend",
+          "psi": 0.0001,
+          "ks_statistic": 0.0032,
+          "ks_pvalue": 0.9999998828148957,
+          "status": "OK"
+        },
+        {
+          "feature": "is_holiday",
+          "psi": 0.0,
+          "ks_statistic": 0.0002,
+          "ks_pvalue": 1.0,
+          "status": "OK"
+        }
+      ]
+    }
+  ]
+}

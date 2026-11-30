@@ -1,0 +1,17 @@
+slice_type,slice,n,positives,recall,precision,false_positives,false_negatives
+time_band,Evening(19-23),1700,24,0.625,0.294,36,9
+time_band,EveningPeak(15-18),1354,199,0.97,0.877,27,6
+time_band,Midday(10-14),1695,297,0.997,0.905,31,1
+time_band,MorningPeak(6-9),1351,308,0.994,0.947,17,2
+time_band,Night(0-5),2015,0,,,0,0
+day_type,Holiday,239,22,0.955,0.538,18,1
+day_type,Weekday,5536,670,0.99,0.939,43,7
+day_type,Weekend,2340,136,0.926,0.716,50,10
+weather_group,Clear/Clouds,5392,0,,,0,0
+weather_group,Mist/Fog/Haze,793,336,0.976,0.97,10,8
+weather_group,Rain/Storm,1132,133,0.985,0.897,15,2
+weather_group,Snow,798,359,0.978,0.803,86,8
+season,Autumn,1562,128,0.969,0.992,1,4
+season,Spring,2196,214,0.995,0.832,43,1
+season,Summer,2203,169,0.982,0.933,12,3
+season,Winter,2154,317,0.968,0.848,55,10

@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/AI.ML.Daata%20Science/GitHub/smart-city-traffic-capstone/part3_machine_learning/mlruns/483204522969858562/cc4686dc397a4b3ca5ec56a8433e9f91/artifacts
+end_time: 1796029570398
+entry_point_name: ''
+experiment_id: '483204522969858562'
+lifecycle_stage: active
+run_id: cc4686dc397a4b3ca5ec56a8433e9f91
+run_name: v3_tuned_hist_gradient_boosting
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796029564228
+status: 3
+tags: []
+user_id: Mohamed Khalil
