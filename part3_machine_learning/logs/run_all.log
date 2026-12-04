@@ -1,0 +1,16 @@
+2026-11-30 12:01:22,675 [INFO] __main__: Cleared previous artefacts
+2026-11-30 12:01:22,675 [INFO] __main__: === Task 1  supervised models ===
+2026-11-30 12:01:42,099 [INFO] __main__: Finished 'Task 1  supervised models' in 19s
+2026-11-30 12:01:42,099 [INFO] __main__: === Task 2  unsupervised learning ===
+2026-11-30 12:02:04,428 [INFO] __main__: Finished 'Task 2  unsupervised learning' in 22s
+2026-11-30 12:02:04,428 [INFO] __main__: === Task 3  LSTM + SHAP ===
+2026-11-30 12:04:32,739 [INFO] __main__: Finished 'Task 3  LSTM + SHAP' in 148s
+2026-11-30 12:04:32,739 [INFO] __main__: === Task 4/6.1/6.2  MLflow tuning, registry, champions ===
+2026-11-30 12:06:11,041 [INFO] __main__: Finished 'Task 4/6.1/6.2  MLflow tuning, registry, champions' in 98s
+2026-11-30 12:06:11,043 [INFO] __main__: === Task 5  recommendation engine ===
+2026-11-30 12:06:16,357 [INFO] __main__: Finished 'Task 5  recommendation engine' in 5s
+2026-11-30 12:06:16,358 [INFO] __main__: === Task 6.4/6.5  monitoring and alerting ===
+2026-11-30 12:06:21,694 [INFO] __main__: Finished 'Task 6.4/6.5  monitoring and alerting' in 5s
+2026-11-30 12:06:21,694 [INFO] __main__: === Task 7  fairness analysis ===
+2026-11-30 12:06:28,413 [INFO] __main__: Finished 'Task 7  fairness analysis' in 7s
+2026-11-30 12:06:28,413 [INFO] __main__: All steps complete. Start the API with: uvicorn src.api_app:app --port 8000

@@ -1,0 +1,23 @@
+2026-11-30 12:01:27,844 [INFO] src.data_prep: Loaded 48204 rows from D:\AI.ML.Daata Science\GitHub\smart-city-traffic-capstone\raw data\Metro_Interstate_Traffic_Volume.csv
+2026-11-30 12:01:27,913 [WARNING] src.data_prep: Dropped 7629 rows with duplicate timestamps (kept most severe weather per hour)
+2026-11-30 12:01:27,928 [WARNING] src.data_prep: Replaced 10 impossible temperatures (0 K) with the monthly median
+2026-11-30 12:01:27,931 [WARNING] src.data_prep: Capped 1 implausible rain_1h outliers at the largest plausible value (55.6 mm)
+2026-11-30 12:01:27,934 [INFO] src.data_prep: Clean data: 40575 hourly rows covering 52551 possible hours (11976 hours missing)
+2026-11-30 12:01:28,016 [INFO] src.data_prep: Chronological split: train 2012-10-02 -> 2017-10-26 (32460 rows); test 2017-10-26 -> 2018-09-30 (8115 rows)
+2026-11-30 12:01:28,019 [INFO] src.data_prep: Congestion quartile thresholds from training data: Q1=1239, median=3415, Q3=4953
+2026-11-30 12:01:28,044 [INFO] src.data_prep: Proxy high_risk positive rate: train 7.39%, test 10.20%
+2026-11-30 12:01:29,500 [INFO] src.tracking: MLflow run 'Linear Regression (baseline)' logged in experiment 'task1-regression' (run_id=da7170412f5c4d7699c011ca75ff53ed)
+2026-11-30 12:01:29,505 [INFO] __main__: Regression | Linear Regression (baseline)   MAE=637.2 RMSE=854.0 R2=0.812
+2026-11-30 12:01:32,014 [INFO] src.tracking: MLflow run 'Random Forest' logged in experiment 'task1-regression' (run_id=d65ef8b99dfe44e78498857a2edae321)
+2026-11-30 12:01:32,019 [INFO] __main__: Regression | Random Forest                  MAE=237.1 RMSE=404.0 R2=0.958
+2026-11-30 12:01:37,485 [INFO] src.tracking: MLflow run 'Gradient Boosting (HistGB)' logged in experiment 'task1-regression' (run_id=4f46ab2adf5a4be1924342d1047d5a70)
+2026-11-30 12:01:37,490 [INFO] __main__: Regression | Gradient Boosting (HistGB)     MAE=239.6 RMSE=402.2 R2=0.958
+2026-11-30 12:01:37,957 [INFO] __main__: Best regressor on test MAE: Random Forest
+2026-11-30 12:01:38,276 [INFO] src.tracking: MLflow run 'Logistic Regression (baseline)' logged in experiment 'task1-classification' (run_id=fc8c9c8ac31a44498ed9c0940cc18ac6)
+2026-11-30 12:01:38,281 [INFO] __main__: Classification | Logistic Regression (baseline) acc=0.960 prec=0.720 rec=0.989 f1=0.833 auc=0.995
+2026-11-30 12:01:39,623 [INFO] src.tracking: MLflow run 'Random Forest' logged in experiment 'task1-classification' (run_id=92e64c2588074a8bbc83c250a461d65e)
+2026-11-30 12:01:39,629 [INFO] __main__: Classification | Random Forest                  acc=0.985 prec=0.883 rec=0.986 f1=0.932 auc=0.997
+2026-11-30 12:01:41,183 [INFO] src.tracking: MLflow run 'Gradient Boosting (HistGB)' logged in experiment 'task1-classification' (run_id=847305a1a01a44828223897b4f88a3b3)
+2026-11-30 12:01:41,187 [INFO] __main__: Classification | Gradient Boosting (HistGB)     acc=0.985 prec=0.890 rec=0.970 f1=0.928 auc=0.998
+2026-11-30 12:01:41,609 [INFO] __main__: Best classifier on test F1: Random Forest
+2026-11-30 12:01:41,611 [INFO] __main__: Task 1 complete

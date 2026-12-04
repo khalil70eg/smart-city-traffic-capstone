@@ -1,0 +1,7 @@
+2026-11-28 16:00:48,174 [INFO] Loaded feature dataset from D:\AI.ML.Daata Science\GitHub\smart-city-traffic-capstone\part2_python\output\traffic_features.csv
+2026-11-28 16:00:48,176 [INFO] Creating figures from dataset with shape (48187, 41)
+2026-11-28 16:00:50,699 [INFO] Figure saved successfully: D:\AI.ML.Daata Science\GitHub\smart-city-traffic-capstone\part2_python\figures\traffic_by_hour_weekday_weekend.png
+2026-11-28 16:00:52,957 [INFO] Figure saved successfully: D:\AI.ML.Daata Science\GitHub\smart-city-traffic-capstone\part2_python\figures\temperature_vs_traffic.png
+2026-11-28 16:00:56,070 [INFO] Figure saved successfully: D:\AI.ML.Daata Science\GitHub\smart-city-traffic-capstone\part2_python\figures\traffic_distribution.png
+2026-11-28 16:00:57,011 [INFO] Figure saved successfully: D:\AI.ML.Daata Science\GitHub\smart-city-traffic-capstone\part2_python\figures\congestion_by_weather.png
+2026-11-28 16:00:57,019 [INFO] All 4 figures created in D:\AI.ML.Daata Science\GitHub\smart-city-traffic-capstone\part2_python\figures

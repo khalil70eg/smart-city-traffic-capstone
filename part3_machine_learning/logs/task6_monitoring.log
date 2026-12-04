@@ -1,0 +1,38 @@
+2026-11-30 12:06:19,627 [INFO] src.data_prep: Loaded 48204 rows from D:\AI.ML.Daata Science\GitHub\smart-city-traffic-capstone\raw data\Metro_Interstate_Traffic_Volume.csv
+2026-11-30 12:06:19,694 [WARNING] src.data_prep: Dropped 7629 rows with duplicate timestamps (kept most severe weather per hour)
+2026-11-30 12:06:19,710 [WARNING] src.data_prep: Replaced 10 impossible temperatures (0 K) with the monthly median
+2026-11-30 12:06:19,712 [WARNING] src.data_prep: Capped 1 implausible rain_1h outliers at the largest plausible value (55.6 mm)
+2026-11-30 12:06:19,715 [INFO] src.data_prep: Clean data: 40575 hourly rows covering 52551 possible hours (11976 hours missing)
+2026-11-30 12:06:19,803 [INFO] src.data_prep: Chronological split: train 2012-10-02 -> 2017-10-26 (32460 rows); test 2017-10-26 -> 2018-09-30 (8115 rows)
+2026-11-30 12:06:19,806 [INFO] src.data_prep: Congestion quartile thresholds from training data: Q1=1239, median=3415, Q3=4953
+2026-11-30 12:06:19,832 [INFO] src.data_prep: Proxy high_risk positive rate: train 7.39%, test 10.20%
+2026-11-30 12:06:20,241 [INFO] src.inference: Loaded champion regressor and classifier from D:\AI.ML.Daata Science\GitHub\smart-city-traffic-capstone\part3_machine_learning\models
+2026-11-30 12:06:20,503 [INFO] __main__: Monitoring PASS for batch 'holdout_year' (MAE ratio 1.13, max PSI 0.291)
+2026-11-30 12:06:20,504 [WARNING] __main__: Monitoring watch item for batch 'holdout_year': single-feature drift (watch only): clouds_all
+2026-11-30 12:06:20,669 [WARNING] __main__: Monitoring ALERT for batch 'covariate_drift': feature drift: temp_c, snow_1h, clouds_all, weather_severity
+2026-11-30 12:06:20,871 [WARNING] __main__: Monitoring ALERT for batch 'concept_drift': prediction error drift: MAE 824 is 3.92x the reference MAE 210
+2026-11-30 12:06:20,871 [WARNING] __main__: Monitoring watch item for batch 'concept_drift': single-feature drift (watch only): clouds_all
+2026-11-30 12:06:20,872 [INFO] __main__: Alert drills detected as expected: True
+2026-11-30 12:06:21,374 [INFO] __main__: holdout_year     -> PASS / Normal
+2026-11-30 12:06:21,375 [INFO] __main__: covariate_drift  -> ALERT / Requires investigation
+2026-11-30 12:06:21,375 [INFO] __main__: concept_drift    -> ALERT / Requires investigation
+2026-11-30 12:06:21,375 [INFO] __main__: Overall status: PASS / Normal. Dashboard: D:\AI.ML.Daata Science\GitHub\smart-city-traffic-capstone\part3_machine_learning\outputs\monitoring_dashboard.html
+2026-11-30 13:59:48,511 [INFO] src.data_prep: Loaded 48204 rows from D:\AI.ML.Daata Science\GitHub\smart-city-traffic-capstone\raw data\Metro_Interstate_Traffic_Volume.csv
+2026-11-30 13:59:48,581 [WARNING] src.data_prep: Dropped 7629 rows with duplicate timestamps (kept most severe weather per hour)
+2026-11-30 13:59:48,600 [WARNING] src.data_prep: Replaced 10 impossible temperatures (0 K) with the monthly median
+2026-11-30 13:59:48,603 [WARNING] src.data_prep: Capped 1 implausible rain_1h outliers at the largest plausible value (55.6 mm)
+2026-11-30 13:59:48,605 [INFO] src.data_prep: Clean data: 40575 hourly rows covering 52551 possible hours (11976 hours missing)
+2026-11-30 13:59:48,687 [INFO] src.data_prep: Chronological split: train 2012-10-02 -> 2017-10-26 (32460 rows); test 2017-10-26 -> 2018-09-30 (8115 rows)
+2026-11-30 13:59:48,690 [INFO] src.data_prep: Congestion quartile thresholds from training data: Q1=1239, median=3415, Q3=4953
+2026-11-30 13:59:48,716 [INFO] src.data_prep: Proxy high_risk positive rate: train 7.39%, test 10.20%
+2026-11-30 13:59:49,142 [INFO] src.inference: Loaded champion regressor and classifier from D:\AI.ML.Daata Science\GitHub\smart-city-traffic-capstone\part3_machine_learning\models
+2026-11-30 13:59:49,416 [INFO] __main__: Monitoring PASS for batch 'holdout_year' (MAE ratio 1.13, max PSI 0.291)
+2026-11-30 13:59:49,416 [WARNING] __main__: Monitoring watch item for batch 'holdout_year': single-feature drift (watch only): clouds_all
+2026-11-30 13:59:49,630 [WARNING] __main__: Monitoring ALERT for batch 'covariate_drift': feature drift: temp_c, snow_1h, clouds_all, weather_severity
+2026-11-30 13:59:49,846 [WARNING] __main__: Monitoring ALERT for batch 'concept_drift': prediction error drift: MAE 824 is 3.92x the reference MAE 210
+2026-11-30 13:59:49,846 [WARNING] __main__: Monitoring watch item for batch 'concept_drift': single-feature drift (watch only): clouds_all
+2026-11-30 13:59:49,848 [INFO] __main__: Alert drills detected as expected: True
+2026-11-30 13:59:50,393 [INFO] __main__: holdout_year     -> PASS / Normal
+2026-11-30 13:59:50,394 [INFO] __main__: covariate_drift  -> ALERT / Requires investigation
+2026-11-30 13:59:50,394 [INFO] __main__: concept_drift    -> ALERT / Requires investigation
+2026-11-30 13:59:50,394 [INFO] __main__: Overall status: PASS / Normal. Dashboard: D:\AI.ML.Daata Science\GitHub\smart-city-traffic-capstone\part3_machine_learning\outputs\monitoring_dashboard.html

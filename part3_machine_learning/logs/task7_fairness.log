@@ -1,0 +1,120 @@
+2026-11-30 12:06:25,251 [INFO] src.data_prep: Loaded 48204 rows from D:\AI.ML.Daata Science\GitHub\smart-city-traffic-capstone\raw data\Metro_Interstate_Traffic_Volume.csv
+2026-11-30 12:06:25,317 [WARNING] src.data_prep: Dropped 7629 rows with duplicate timestamps (kept most severe weather per hour)
+2026-11-30 12:06:25,334 [WARNING] src.data_prep: Replaced 10 impossible temperatures (0 K) with the monthly median
+2026-11-30 12:06:25,338 [WARNING] src.data_prep: Capped 1 implausible rain_1h outliers at the largest plausible value (55.6 mm)
+2026-11-30 12:06:25,341 [INFO] src.data_prep: Clean data: 40575 hourly rows covering 52551 possible hours (11976 hours missing)
+2026-11-30 12:06:25,428 [INFO] src.data_prep: Chronological split: train 2012-10-02 -> 2017-10-26 (32460 rows); test 2017-10-26 -> 2018-09-30 (8115 rows)
+2026-11-30 12:06:25,431 [INFO] src.data_prep: Congestion quartile thresholds from training data: Q1=1239, median=3415, Q3=4953
+2026-11-30 12:06:25,457 [INFO] src.data_prep: Proxy high_risk positive rate: train 7.39%, test 10.20%
+2026-11-30 12:06:25,747 [INFO] src.inference: Loaded champion regressor and classifier from D:\AI.ML.Daata Science\GitHub\smart-city-traffic-capstone\part3_machine_learning\models
+2026-11-30 12:06:25,775 [INFO] __main__: Coverage by year:
+ year  rows      first       last  missing_hours_pct
+ 2012  2103 2012-10-02 2012-12-31                3.3
+ 2013  7294 2013-01-01 2013-12-31               16.7
+ 2014  4501 2014-01-01 2014-08-08               14.4
+ 2015  3593 2015-06-11 2015-12-31               26.3
+ 2016  7838 2016-01-01 2016-12-31               10.8
+ 2017  8713 2017-01-01 2017-12-31                0.5
+ 2018  6533 2018-01-01 2018-09-30                0.3
+2026-11-30 12:06:25,779 [WARNING] __main__: Weather categories with fewer than 100 training rows (unreliable estimates): Smoke=18, Squall=1
+2026-11-30 12:06:25,902 [INFO] __main__: Regression error by slice:
+         slice_type              slice    n  mean_volume   mae  relative_mae_pct  bias_mean_error
+          time_band     Evening(19-23) 1700         2544 259.4              10.2            -30.6
+          time_band EveningPeak(15-18) 1354         5169 329.6               6.4            -32.9
+          time_band      Midday(10-14) 1695         4622 255.1               5.5             -2.2
+          time_band   MorningPeak(6-9) 1351         4452 317.9               7.1             10.5
+          time_band         Night(0-5) 2015          837  86.8              10.4            -13.0
+           day_type            Holiday  239         2482 612.9              24.7            111.3
+           day_type            Weekday 5536         3616 202.7               5.6             -6.6
+           day_type            Weekend 2340         2669 280.2              10.5            -43.7
+      weather_group       Clear/Clouds 5392         3384 224.2               6.6            -40.3
+      weather_group      Mist/Fog/Haze  793         2923 176.5               6.0            -59.4
+      weather_group         Rain/Storm 1132         3441 184.0               5.3             15.2
+      weather_group               Snow  798         3006 459.6              15.3            168.9
+             season             Autumn 1562         3328 235.4               7.1            -70.1
+             season             Spring 2196         3380 236.8               7.0             34.8
+             season             Summer 2203         3370 176.2               5.2             -3.9
+             season             Winter 2154         3163 301.0               9.5            -33.0
+congestion_category               High 2094         4340 293.3               6.8            -27.3
+congestion_category                Low 1989          603  99.6              16.5             52.0
+congestion_category             Medium 2012         2514 300.9              12.0             49.5
+congestion_category             Severe 2020         5699 250.8               4.4           -127.8
+2026-11-30 12:06:27,721 [INFO] __main__: Classification by slice:
+   slice_type              slice    n  positives  recall  precision  false_positives  false_negatives
+    time_band     Evening(19-23) 1700         24   0.625      0.294               36                9
+    time_band EveningPeak(15-18) 1354        199   0.970      0.877               27                6
+    time_band      Midday(10-14) 1695        297   0.997      0.905               31                1
+    time_band   MorningPeak(6-9) 1351        308   0.994      0.947               17                2
+    time_band         Night(0-5) 2015          0     NaN        NaN                0                0
+     day_type            Holiday  239         22   0.955      0.538               18                1
+     day_type            Weekday 5536        670   0.990      0.939               43                7
+     day_type            Weekend 2340        136   0.926      0.716               50               10
+weather_group       Clear/Clouds 5392          0     NaN        NaN                0                0
+weather_group      Mist/Fog/Haze  793        336   0.976      0.970               10                8
+weather_group         Rain/Storm 1132        133   0.985      0.897               15                2
+weather_group               Snow  798        359   0.978      0.803               86                8
+       season             Autumn 1562        128   0.969      0.992                1                4
+       season             Spring 2196        214   0.995      0.832               43                1
+       season             Summer 2203        169   0.982      0.933               12                3
+       season             Winter 2154        317   0.968      0.848               55               10
+2026-11-30 12:06:28,168 [INFO] __main__: Task 7 analysis complete
+2026-11-30 13:59:54,988 [INFO] src.data_prep: Loaded 48204 rows from D:\AI.ML.Daata Science\GitHub\smart-city-traffic-capstone\raw data\Metro_Interstate_Traffic_Volume.csv
+2026-11-30 13:59:55,057 [WARNING] src.data_prep: Dropped 7629 rows with duplicate timestamps (kept most severe weather per hour)
+2026-11-30 13:59:55,076 [WARNING] src.data_prep: Replaced 10 impossible temperatures (0 K) with the monthly median
+2026-11-30 13:59:55,081 [WARNING] src.data_prep: Capped 1 implausible rain_1h outliers at the largest plausible value (55.6 mm)
+2026-11-30 13:59:55,084 [INFO] src.data_prep: Clean data: 40575 hourly rows covering 52551 possible hours (11976 hours missing)
+2026-11-30 13:59:55,171 [INFO] src.data_prep: Chronological split: train 2012-10-02 -> 2017-10-26 (32460 rows); test 2017-10-26 -> 2018-09-30 (8115 rows)
+2026-11-30 13:59:55,173 [INFO] src.data_prep: Congestion quartile thresholds from training data: Q1=1239, median=3415, Q3=4953
+2026-11-30 13:59:55,206 [INFO] src.data_prep: Proxy high_risk positive rate: train 7.39%, test 10.20%
+2026-11-30 13:59:55,573 [INFO] src.inference: Loaded champion regressor and classifier from D:\AI.ML.Daata Science\GitHub\smart-city-traffic-capstone\part3_machine_learning\models
+2026-11-30 13:59:55,603 [INFO] __main__: Coverage by year:
+ year  rows      first       last  missing_hours_pct
+ 2012  2103 2012-10-02 2012-12-31                3.3
+ 2013  7294 2013-01-01 2013-12-31               16.7
+ 2014  4501 2014-01-01 2014-08-08               14.4
+ 2015  3593 2015-06-11 2015-12-31               26.3
+ 2016  7838 2016-01-01 2016-12-31               10.8
+ 2017  8713 2017-01-01 2017-12-31                0.5
+ 2018  6533 2018-01-01 2018-09-30                0.3
+2026-11-30 13:59:55,608 [WARNING] __main__: Weather categories with fewer than 100 training rows (unreliable estimates): Smoke=18, Squall=1
+2026-11-30 13:59:55,744 [INFO] __main__: Regression error by slice:
+         slice_type              slice    n  mean_volume   mae  relative_mae_pct  bias_mean_error
+          time_band     Evening(19-23) 1700         2544 259.4              10.2            -30.6
+          time_band EveningPeak(15-18) 1354         5169 329.6               6.4            -32.9
+          time_band      Midday(10-14) 1695         4622 255.1               5.5             -2.2
+          time_band   MorningPeak(6-9) 1351         4452 317.9               7.1             10.5
+          time_band         Night(0-5) 2015          837  86.8              10.4            -13.0
+           day_type            Holiday  239         2482 612.9              24.7            111.3
+           day_type            Weekday 5536         3616 202.7               5.6             -6.6
+           day_type            Weekend 2340         2669 280.2              10.5            -43.7
+      weather_group       Clear/Clouds 5392         3384 224.2               6.6            -40.3
+      weather_group      Mist/Fog/Haze  793         2923 176.5               6.0            -59.4
+      weather_group         Rain/Storm 1132         3441 184.0               5.3             15.2
+      weather_group               Snow  798         3006 459.6              15.3            168.9
+             season             Autumn 1562         3328 235.4               7.1            -70.1
+             season             Spring 2196         3380 236.8               7.0             34.8
+             season             Summer 2203         3370 176.2               5.2             -3.9
+             season             Winter 2154         3163 301.0               9.5            -33.0
+congestion_category               High 2094         4340 293.3               6.8            -27.3
+congestion_category                Low 1989          603  99.6              16.5             52.0
+congestion_category             Medium 2012         2514 300.9              12.0             49.5
+congestion_category             Severe 2020         5699 250.8               4.4           -127.8
+2026-11-30 13:59:57,485 [INFO] __main__: Classification by slice:
+   slice_type              slice    n  positives  recall  precision  false_positives  false_negatives
+    time_band     Evening(19-23) 1700         24   0.625      0.294               36                9
+    time_band EveningPeak(15-18) 1354        199   0.970      0.877               27                6
+    time_band      Midday(10-14) 1695        297   0.997      0.905               31                1
+    time_band   MorningPeak(6-9) 1351        308   0.994      0.947               17                2
+    time_band         Night(0-5) 2015          0     NaN        NaN                0                0
+     day_type            Holiday  239         22   0.955      0.538               18                1
+     day_type            Weekday 5536        670   0.990      0.939               43                7
+     day_type            Weekend 2340        136   0.926      0.716               50               10
+weather_group       Clear/Clouds 5392          0     NaN        NaN                0                0
+weather_group      Mist/Fog/Haze  793        336   0.976      0.970               10                8
+weather_group         Rain/Storm 1132        133   0.985      0.897               15                2
+weather_group               Snow  798        359   0.978      0.803               86                8
+       season             Autumn 1562        128   0.969      0.992                1                4
+       season             Spring 2196        214   0.995      0.832               43                1
+       season             Summer 2203        169   0.982      0.933               12                3
+       season             Winter 2154        317   0.968      0.848               55               10
+2026-11-30 13:59:57,952 [INFO] __main__: Task 7 analysis complete

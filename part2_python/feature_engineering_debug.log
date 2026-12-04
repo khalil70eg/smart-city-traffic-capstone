@@ -1,0 +1,7 @@
+2026-11-28 15:57:42,513 [DEBUG] Weekend share: 0.2843; hour range: 0-23
+2026-11-28 15:57:42,656 [DEBUG] weather_main categories encoded: ['weather_clear', 'weather_clouds', 'weather_drizzle', 'weather_fog', 'weather_haze', 'weather_mist', 'weather_rain', 'weather_smoke', 'weather_snow', 'weather_squall', 'weather_thunderstorm']
+2026-11-28 15:57:42,659 [DEBUG] Share of rows: holiday=0.0013, freezing=0.2773, raining=0.0719, snowing=0.0013, overcast=0.4794
+2026-11-28 15:57:42,677 [DEBUG] z-score temp_celsius: mean=8.1136, std=12.7086
+2026-11-28 15:57:42,681 [DEBUG] min-max clouds_all: min=0.0000, max=100.0000
+2026-11-28 15:57:42,685 [DEBUG] min-max log1p(rain_1h): min=0.0000, max=4.0365
+2026-11-28 15:57:42,778 [DEBUG] Final columns: ['holiday', 'temp', 'rain_1h', 'snow_1h', 'clouds_all', 'weather_main', 'weather_description', 'date_time', 'traffic_volume', 'hour', 'day_of_week', 'month', 'is_weekend', 'hour_sin', 'hour_cos', 'day_of_week_sin', 'day_of_week_cos', 'month_sin', 'month_cos', 'is_holiday', 'temp_celsius', 'is_freezing', 'is_raining', 'is_snowing', 'is_overcast', 'weather_clear', 'weather_clouds', 'weather_drizzle', 'weather_fog', 'weather_haze', 'weather_mist', 'weather_rain', 'weather_smoke', 'weather_snow', 'weather_squall', 'weather_thunderstorm', 'temp_scaled', 'clouds_all_scaled', 'rain_1h_scaled', 'congestion_level', 'congestion_code']

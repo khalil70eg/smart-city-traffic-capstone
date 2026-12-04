@@ -1,0 +1,30 @@
+2026-11-29 20:25:46,773 [INFO] Command invoked: at {'when': '2017-05-18'}
+2026-11-29 20:25:48,652 [INFO] Command invoked: at {'when': '2017-05-18 08:00'}
+2026-11-29 20:25:50,355 [INFO] Command invoked: at {'when': '2017-13-45'}
+2026-11-29 20:25:50,750 [ERROR] Invalid date/time '2017-13-45'. Use YYYY-MM-DD or 'YYYY-MM-DD HH:MM'.
+2026-11-29 20:25:52,061 [INFO] Command invoked: at {'when': '1999-01-01'}
+2026-11-29 20:25:52,474 [WARNING] No records for 1999-01-01 (data covers 2012-10-02 to 2018-09-30).
+2026-11-29 20:25:53,810 [INFO] Command invoked: peaks {'top': 3}
+2026-11-29 20:25:55,568 [INFO] Command invoked: compare {'top': 3}
+2026-11-29 20:25:57,319 [INFO] Command invoked: recommend {'day': 'weekday', 'top': 3, 'from_hour': 6, 'to_hour': 22}
+2026-11-29 20:25:59,091 [INFO] Command invoked: weather {'condition': None}
+2026-11-29 20:26:00,812 [INFO] Command invoked: weather {'condition': 'foo'}
+2026-11-29 20:26:01,202 [ERROR] Unknown weather condition 'foo'. Choose from: clear, clouds, drizzle, fog, haze, mist, rain, smoke, snow, squall, thunderstorm.
+2026-11-29 20:26:02,485 [INFO] Command invoked: weather {'condition': 'rain'}
+2026-11-29 20:26:04,247 [ERROR] Invalid command line: argument command: invalid choice: 'bogus' (choose from 'at', 'peaks', 'compare', 'recommend', 'weather') (run with --help for usage)
+2026-11-29 20:26:05,604 [ERROR] Invalid command line: argument --top: 'x' is not a whole number (run with --help for usage)
+2026-11-29 20:53:00,032 [INFO] Command invoked: at {'when': '2017-05-18'}
+2026-11-29 20:53:01,793 [INFO] Command invoked: at {'when': '2017-05-18 08:00'}
+2026-11-29 20:53:03,464 [INFO] Command invoked: at {'when': '2017-13-45'}
+2026-11-29 20:53:03,843 [ERROR] Invalid date/time '2017-13-45'. Use YYYY-MM-DD or 'YYYY-MM-DD HH:MM'.
+2026-11-29 20:53:05,165 [INFO] Command invoked: at {'when': '1999-01-01'}
+2026-11-29 20:53:05,591 [WARNING] No records for 1999-01-01 (data covers 2012-10-02 to 2018-09-30).
+2026-11-29 20:53:06,857 [INFO] Command invoked: peaks {'top': 3}
+2026-11-29 20:53:08,523 [INFO] Command invoked: compare {'top': 3}
+2026-11-29 20:53:10,356 [INFO] Command invoked: recommend {'day': 'weekday', 'top': 3, 'from_hour': 6, 'to_hour': 22}
+2026-11-29 20:53:12,037 [INFO] Command invoked: weather {'condition': None}
+2026-11-29 20:53:13,709 [INFO] Command invoked: weather {'condition': 'foo'}
+2026-11-29 20:53:14,083 [ERROR] Unknown weather condition 'foo'. Choose from: clear, clouds, drizzle, fog, haze, mist, rain, smoke, snow, squall, thunderstorm.
+2026-11-29 20:53:15,331 [INFO] Command invoked: weather {'condition': 'rain'}
+2026-11-29 20:53:16,957 [ERROR] Invalid command line: argument command: invalid choice: 'bogus' (choose from 'at', 'peaks', 'compare', 'recommend', 'weather') (run with --help for usage)
+2026-11-29 20:53:18,223 [ERROR] Invalid command line: argument --top: 'x' is not a whole number (run with --help for usage)

@@ -1,0 +1,38 @@
+2026-11-30 12:04:37,260 [INFO] src.data_prep: Loaded 48204 rows from D:\AI.ML.Daata Science\GitHub\smart-city-traffic-capstone\raw data\Metro_Interstate_Traffic_Volume.csv
+2026-11-30 12:04:37,333 [WARNING] src.data_prep: Dropped 7629 rows with duplicate timestamps (kept most severe weather per hour)
+2026-11-30 12:04:37,353 [WARNING] src.data_prep: Replaced 10 impossible temperatures (0 K) with the monthly median
+2026-11-30 12:04:37,355 [WARNING] src.data_prep: Capped 1 implausible rain_1h outliers at the largest plausible value (55.6 mm)
+2026-11-30 12:04:37,359 [INFO] src.data_prep: Clean data: 40575 hourly rows covering 52551 possible hours (11976 hours missing)
+2026-11-30 12:04:37,441 [INFO] src.data_prep: Chronological split: train 2012-10-02 -> 2017-10-26 (32460 rows); test 2017-10-26 -> 2018-09-30 (8115 rows)
+2026-11-30 12:04:37,443 [INFO] src.data_prep: Congestion quartile thresholds from training data: Q1=1239, median=3415, Q3=4953
+2026-11-30 12:04:37,472 [INFO] src.data_prep: Proxy high_risk positive rate: train 7.39%, test 10.20%
+2026-11-30 12:04:37,509 [INFO] __main__: Tuning on 27591 rows, validating on 4869 later rows
+2026-11-30 12:04:42,357 [INFO] __main__: task4-regression-tuning trial {'learning_rate': 0.05, 'max_iter': 200, 'max_leaf_nodes': 31} -> {'val_mae': 210.767}
+2026-11-30 12:04:45,479 [INFO] __main__: task4-regression-tuning trial {'learning_rate': 0.05, 'max_iter': 200, 'max_leaf_nodes': 63} -> {'val_mae': 210.731}
+2026-11-30 12:04:48,589 [INFO] __main__: task4-regression-tuning trial {'learning_rate': 0.05, 'max_iter': 400, 'max_leaf_nodes': 31} -> {'val_mae': 212.122}
+2026-11-30 12:04:54,003 [INFO] __main__: task4-regression-tuning trial {'learning_rate': 0.05, 'max_iter': 400, 'max_leaf_nodes': 63} -> {'val_mae': 215.145}
+2026-11-30 12:04:55,673 [INFO] __main__: task4-regression-tuning trial {'learning_rate': 0.1, 'max_iter': 200, 'max_leaf_nodes': 31} -> {'val_mae': 212.388}
+2026-11-30 12:04:58,269 [INFO] __main__: task4-regression-tuning trial {'learning_rate': 0.1, 'max_iter': 200, 'max_leaf_nodes': 63} -> {'val_mae': 217.682}
+2026-11-30 12:05:01,165 [INFO] __main__: task4-regression-tuning trial {'learning_rate': 0.1, 'max_iter': 400, 'max_leaf_nodes': 31} -> {'val_mae': 217.209}
+2026-11-30 12:05:05,943 [INFO] __main__: task4-regression-tuning trial {'learning_rate': 0.1, 'max_iter': 400, 'max_leaf_nodes': 63} -> {'val_mae': 223.18}
+2026-11-30 12:05:05,949 [INFO] __main__: task4-regression-tuning best params: {'learning_rate': 0.05, 'max_iter': 200, 'max_leaf_nodes': 63}
+2026-11-30 12:05:07,284 [INFO] __main__: task4-classification-tuning trial {'learning_rate': 0.05, 'max_iter': 150, 'max_depth': None} -> {'val_f1': 0.97}
+2026-11-30 12:05:08,698 [INFO] __main__: task4-classification-tuning trial {'learning_rate': 0.05, 'max_iter': 150, 'max_depth': 6} -> {'val_f1': 0.969}
+2026-11-30 12:05:10,004 [INFO] __main__: task4-classification-tuning trial {'learning_rate': 0.05, 'max_iter': 300, 'max_depth': None} -> {'val_f1': 0.97}
+2026-11-30 12:05:11,263 [INFO] __main__: task4-classification-tuning trial {'learning_rate': 0.05, 'max_iter': 300, 'max_depth': 6} -> {'val_f1': 0.969}
+2026-11-30 12:05:12,140 [INFO] __main__: task4-classification-tuning trial {'learning_rate': 0.1, 'max_iter': 150, 'max_depth': None} -> {'val_f1': 0.97}
+2026-11-30 12:05:12,904 [INFO] __main__: task4-classification-tuning trial {'learning_rate': 0.1, 'max_iter': 150, 'max_depth': 6} -> {'val_f1': 0.97}
+2026-11-30 12:05:13,781 [INFO] __main__: task4-classification-tuning trial {'learning_rate': 0.1, 'max_iter': 300, 'max_depth': None} -> {'val_f1': 0.97}
+2026-11-30 12:05:14,585 [INFO] __main__: task4-classification-tuning trial {'learning_rate': 0.1, 'max_iter': 300, 'max_depth': 6} -> {'val_f1': 0.97}
+2026-11-30 12:05:14,591 [INFO] __main__: task4-classification-tuning best params: {'learning_rate': 0.05, 'max_iter': 150, 'max_depth': None}
+2026-11-30 12:05:23,393 [INFO] src.tracking: MLflow run 'v1_linear_regression' logged in experiment 'task6-model-versions-regression' (run_id=59f890ce4ca244f0aa1edac8ac36e892)
+2026-11-30 12:05:34,594 [INFO] src.tracking: MLflow run 'v2_random_forest' logged in experiment 'task6-model-versions-regression' (run_id=ef0da8ce13264c0095b2bb196bbb0837)
+2026-11-30 12:05:46,708 [INFO] src.tracking: MLflow run 'v3_tuned_hist_gradient_boosting' logged in experiment 'task6-model-versions-regression' (run_id=f46e26033a3d474ca8440094ef8f72e6)
+2026-11-30 12:05:46,827 [INFO] __main__: traffic_volume_regressor: champion is version 2 (random_forest, selected on validation)
+2026-11-30 12:05:52,995 [INFO] src.tracking: MLflow run 'v1_logistic_regression' logged in experiment 'task6-model-versions-classification' (run_id=7cc6be14e1614b2d8cf4433d6b0af626)
+2026-11-30 12:06:01,568 [INFO] src.tracking: MLflow run 'v2_random_forest' logged in experiment 'task6-model-versions-classification' (run_id=9e3c81eb9e5f4fa3bd3e0ca98ad555e9)
+2026-11-30 12:06:10,397 [INFO] src.tracking: MLflow run 'v3_tuned_hist_gradient_boosting' logged in experiment 'task6-model-versions-classification' (run_id=cc4686dc397a4b3ca5ec56a8433e9f91)
+2026-11-30 12:06:10,532 [INFO] __main__: traffic_risk_classifier: champion is version 3 (tuned_hist_gradient_boosting, selected on validation)
+2026-11-30 12:06:10,669 [INFO] __main__: Saved champion models to D:\AI.ML.Daata Science\GitHub\smart-city-traffic-capstone\part3_machine_learning\models
+2026-11-30 12:06:10,676 [INFO] __main__: Wrote D:\AI.ML.Daata Science\GitHub\smart-city-traffic-capstone\part3_machine_learning\reports\model_versions.md
+2026-11-30 12:06:10,678 [INFO] __main__: Task 4 / 6.1 / 6.2 complete

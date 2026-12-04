@@ -1,0 +1,38 @@
+2026-11-30 12:01:45,889 [INFO] src.data_prep: Loaded 48204 rows from D:\AI.ML.Daata Science\GitHub\smart-city-traffic-capstone\raw data\Metro_Interstate_Traffic_Volume.csv
+2026-11-30 12:01:45,974 [WARNING] src.data_prep: Dropped 7629 rows with duplicate timestamps (kept most severe weather per hour)
+2026-11-30 12:01:45,992 [WARNING] src.data_prep: Replaced 10 impossible temperatures (0 K) with the monthly median
+2026-11-30 12:01:45,994 [WARNING] src.data_prep: Capped 1 implausible rain_1h outliers at the largest plausible value (55.6 mm)
+2026-11-30 12:01:45,998 [INFO] src.data_prep: Clean data: 40575 hourly rows covering 52551 possible hours (11976 hours missing)
+2026-11-30 12:01:49,566 [INFO] __main__: k=2 inertia=141398 silhouette=0.297
+2026-11-30 12:01:51,502 [INFO] __main__: k=3 inertia=112712 silhouette=0.323
+2026-11-30 12:01:53,375 [INFO] __main__: k=4 inertia=98213 silhouette=0.326
+2026-11-30 12:01:55,269 [INFO] __main__: k=5 inertia=82716 silhouette=0.315
+2026-11-30 12:01:57,065 [INFO] __main__: k=6 inertia=71431 silhouette=0.326
+2026-11-30 12:01:58,831 [INFO] __main__: k=7 inertia=62789 silhouette=0.333
+2026-11-30 12:02:00,836 [INFO] __main__: k=8 inertia=54639 silhouette=0.346
+2026-11-30 12:02:01,195 [INFO] __main__: Selected k=8 by silhouette score
+2026-11-30 12:02:02,272 [INFO] __main__: Cluster profiles:
+         hours  share_pct  mean_volume  median_hour  weekend_share  mean_weather_severity  proxy_high_risk_share dominant_weather
+cluster                                                                                                                          
+1         6065      14.95      5448.61         16.0           0.00                   0.88                   0.04           Clouds
+5         6287      15.49      5175.55          9.0           0.00                   0.75                   0.12           Clouds
+4         3351       8.26      4980.85         11.0           0.08                   3.72                   0.54             Rain
+6         5664      13.96      3933.68         15.0           1.00                   1.04                   0.05           Clouds
+2         5269      12.99      2565.53         21.0           0.00                   0.80                   0.00           Clouds
+3         3671       9.05      1316.97          5.0           0.27                   3.82                   0.01             Snow
+0         4672      11.51      1229.37          5.0           1.00                   0.77                   0.00            Clear
+7         5596      13.79       869.62          2.0           0.00                   0.65                   0.00            Clear
+2026-11-30 12:02:04,123 [INFO] __main__: Apriori found 550 frequent itemsets (min_support=1%)
+2026-11-30 12:02:04,178 [INFO] __main__: Kept 120 rules (confidence >= 0.5). Highest-lift rules:
+                                                    antecedents       consequents  support  confidence  lift
+         day=Weekend AND temp=Freezing(<0C) AND time=Night(0-5)    congestion=Low    0.022       0.947 3.788
+     day=Weekday AND temp=Cold(0-10C) AND time=MorningPeak(6-9) congestion=Severe    0.023       0.920 3.680
+    day=Weekend AND temp=Warm(>20C) AND time=EveningPeak(15-18)   congestion=High    0.016       0.911 3.643
+day=Weekday AND time=MorningPeak(6-9) AND weather=Mist/Fog/Haze congestion=Severe    0.016       0.908 3.631
+    day=Weekday AND temp=Mild(10-20C) AND time=MorningPeak(6-9) congestion=Severe    0.035       0.906 3.623
+                                day=Weekend AND time=Night(0-5)    congestion=Low    0.064       0.896 3.585
+           day=Weekend AND temp=Cold(0-10C) AND time=Night(0-5)    congestion=Low    0.015       0.894 3.577
+       day=Weekend AND time=Night(0-5) AND weather=Clear/Clouds    congestion=Low    0.043       0.891 3.564
+            day=Weekday AND temp=Warm(>20C) AND time=Night(0-5)    congestion=Low    0.015       0.889 3.555
+   day=Weekday AND time=MorningPeak(6-9) AND weather=Rain/Storm congestion=Severe    0.015       0.881 3.526
+2026-11-30 12:02:04,178 [INFO] __main__: Task 2 complete

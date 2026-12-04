@@ -1,0 +1,60 @@
+2026-11-30 12:06:33,935 [INFO] src.inference: Loaded champion regressor and classifier from D:\AI.ML.Daata Science\GitHub\smart-city-traffic-capstone\part3_machine_learning\models
+2026-11-30 12:06:34,011 [INFO] src.api_app: API ready (regressor v2, classifier v3)
+2026-11-30 12:06:34,022 [INFO] httpx: HTTP Request: GET http://testserver/health "HTTP/1.1 200 OK"
+2026-11-30 12:06:34,092 [INFO] src.api_app: Volume prediction for 2018-10-15 17:00:00 (Clear): 5875
+2026-11-30 12:06:34,093 [INFO] httpx: HTTP Request: POST http://testserver/predict/traffic-volume "HTTP/1.1 200 OK"
+2026-11-30 12:06:34,153 [INFO] src.api_app: Volume prediction for 2018-10-15 03:00:00 (Clear): 322
+2026-11-30 12:06:34,155 [INFO] httpx: HTTP Request: POST http://testserver/predict/traffic-volume "HTTP/1.1 200 OK"
+2026-11-30 12:06:35,792 [INFO] httpx: HTTP Request: POST http://testserver/predict/risk "HTTP/1.1 200 OK"
+2026-11-30 12:06:35,795 [INFO] httpx: HTTP Request: POST http://testserver/predict/traffic-volume "HTTP/1.1 422 Unprocessable Entity"
+2026-11-30 12:06:35,916 [INFO] httpx: HTTP Request: POST http://testserver/recommend "HTTP/1.1 200 OK"
+2026-11-30 13:29:45,399 [INFO] src.inference: Loaded champion regressor and classifier from D:\AI.ML.Daata Science\GitHub\smart-city-traffic-capstone\part3_machine_learning\models
+2026-11-30 13:29:45,474 [INFO] src.api_app: API ready (regressor v2, classifier v3)
+2026-11-30 13:29:45,483 [INFO] httpx: HTTP Request: GET http://testserver/health "HTTP/1.1 200 OK"
+2026-11-30 13:29:45,549 [INFO] src.api_app: Volume prediction for 2018-10-15 17:00:00 (Clear): 5875
+2026-11-30 13:29:45,550 [INFO] httpx: HTTP Request: POST http://testserver/predict/traffic-volume "HTTP/1.1 200 OK"
+2026-11-30 13:29:45,612 [INFO] src.api_app: Volume prediction for 2018-10-15 03:00:00 (Clear): 322
+2026-11-30 13:29:45,616 [INFO] httpx: HTTP Request: POST http://testserver/predict/traffic-volume "HTTP/1.1 200 OK"
+2026-11-30 13:29:47,638 [INFO] httpx: HTTP Request: POST http://testserver/predict/risk "HTTP/1.1 200 OK"
+2026-11-30 13:29:47,641 [INFO] httpx: HTTP Request: POST http://testserver/predict/traffic-volume "HTTP/1.1 422 Unprocessable Entity"
+2026-11-30 13:29:47,732 [INFO] httpx: HTTP Request: POST http://testserver/recommend "HTTP/1.1 200 OK"
+2026-11-30 13:58:16,847 [INFO] src.inference: Loaded champion regressor and classifier from D:\AI.ML.Daata Science\GitHub\smart-city-traffic-capstone\part3_machine_learning\models
+2026-11-30 13:58:16,930 [INFO] src.api_app: API ready (regressor v2, classifier v3)
+2026-11-30 13:58:16,939 [INFO] httpx: HTTP Request: GET http://testserver/health "HTTP/1.1 200 OK"
+2026-11-30 13:58:16,990 [INFO] src.api_app: Volume prediction for 2018-10-15 17:00:00 (Clear): 5875
+2026-11-30 13:58:16,992 [INFO] httpx: HTTP Request: POST http://testserver/predict/traffic-volume "HTTP/1.1 200 OK"
+2026-11-30 13:58:17,049 [INFO] src.api_app: Volume prediction for 2018-10-15 03:00:00 (Clear): 322
+2026-11-30 13:58:17,050 [INFO] httpx: HTTP Request: POST http://testserver/predict/traffic-volume "HTTP/1.1 200 OK"
+2026-11-30 13:58:18,936 [INFO] httpx: HTTP Request: POST http://testserver/predict/risk "HTTP/1.1 200 OK"
+2026-11-30 13:58:18,939 [INFO] httpx: HTTP Request: POST http://testserver/predict/traffic-volume "HTTP/1.1 422 Unprocessable Entity"
+2026-11-30 13:58:19,033 [INFO] httpx: HTTP Request: POST http://testserver/recommend "HTTP/1.1 200 OK"
+2026-11-30 13:58:53,773 [INFO] src.inference: Loaded champion regressor and classifier from D:\AI.ML.Daata Science\GitHub\smart-city-traffic-capstone\part3_machine_learning\models
+2026-11-30 13:58:53,849 [INFO] src.api_app: API ready (regressor v2, classifier v3)
+2026-11-30 13:58:53,860 [INFO] httpx: HTTP Request: GET http://testserver/health "HTTP/1.1 200 OK"
+2026-11-30 13:58:53,926 [INFO] src.api_app: Volume prediction for 2018-10-15 17:00:00 (Clear): 5875
+2026-11-30 13:58:53,927 [INFO] httpx: HTTP Request: POST http://testserver/predict/traffic-volume "HTTP/1.1 200 OK"
+2026-11-30 13:58:53,988 [INFO] src.api_app: Volume prediction for 2018-10-15 03:00:00 (Clear): 322
+2026-11-30 13:58:53,989 [INFO] httpx: HTTP Request: POST http://testserver/predict/traffic-volume "HTTP/1.1 200 OK"
+2026-11-30 13:58:55,626 [INFO] httpx: HTTP Request: POST http://testserver/predict/risk "HTTP/1.1 200 OK"
+2026-11-30 13:58:55,628 [INFO] httpx: HTTP Request: POST http://testserver/predict/traffic-volume "HTTP/1.1 422 Unprocessable Entity"
+2026-11-30 13:58:55,738 [INFO] httpx: HTTP Request: POST http://testserver/recommend "HTTP/1.1 200 OK"
+2026-11-30 14:00:16,141 [INFO] src.inference: Loaded champion regressor and classifier from D:\AI.ML.Daata Science\GitHub\smart-city-traffic-capstone\part3_machine_learning\models
+2026-11-30 14:00:16,216 [INFO] src.api_app: API ready (regressor v2, classifier v3)
+2026-11-30 14:00:16,225 [INFO] httpx: HTTP Request: GET http://testserver/health "HTTP/1.1 200 OK"
+2026-11-30 14:00:16,290 [INFO] src.api_app: Volume prediction for 2018-10-15 17:00:00 (Clear): 5875
+2026-11-30 14:00:16,294 [INFO] httpx: HTTP Request: POST http://testserver/predict/traffic-volume "HTTP/1.1 200 OK"
+2026-11-30 14:00:16,368 [INFO] src.api_app: Volume prediction for 2018-10-15 03:00:00 (Clear): 322
+2026-11-30 14:00:16,370 [INFO] httpx: HTTP Request: POST http://testserver/predict/traffic-volume "HTTP/1.1 200 OK"
+2026-11-30 14:00:18,061 [INFO] httpx: HTTP Request: POST http://testserver/predict/risk "HTTP/1.1 200 OK"
+2026-11-30 14:00:18,063 [INFO] httpx: HTTP Request: POST http://testserver/predict/traffic-volume "HTTP/1.1 422 Unprocessable Entity"
+2026-11-30 14:00:18,191 [INFO] httpx: HTTP Request: POST http://testserver/recommend "HTTP/1.1 200 OK"
+2026-11-30 14:48:58,812 [INFO] src.inference: Loaded champion regressor and classifier from D:\AI.ML.Daata Science\GitHub\smart-city-traffic-capstone\part3_machine_learning\models
+2026-11-30 14:48:58,889 [INFO] src.api_app: API ready (regressor v2, classifier v3)
+2026-11-30 14:48:58,900 [INFO] httpx: HTTP Request: GET http://testserver/health "HTTP/1.1 200 OK"
+2026-11-30 14:48:58,963 [INFO] src.api_app: Volume prediction for 2018-10-15 17:00:00 (Clear): 5875
+2026-11-30 14:48:58,966 [INFO] httpx: HTTP Request: POST http://testserver/predict/traffic-volume "HTTP/1.1 200 OK"
+2026-11-30 14:48:59,024 [INFO] src.api_app: Volume prediction for 2018-10-15 03:00:00 (Clear): 322
+2026-11-30 14:48:59,025 [INFO] httpx: HTTP Request: POST http://testserver/predict/traffic-volume "HTTP/1.1 200 OK"
+2026-11-30 14:49:01,052 [INFO] httpx: HTTP Request: POST http://testserver/predict/risk "HTTP/1.1 200 OK"
+2026-11-30 14:49:01,055 [INFO] httpx: HTTP Request: POST http://testserver/predict/traffic-volume "HTTP/1.1 422 Unprocessable Entity"
+2026-11-30 14:49:01,154 [INFO] httpx: HTTP Request: POST http://testserver/recommend "HTTP/1.1 200 OK"
