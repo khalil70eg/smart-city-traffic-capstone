@@ -11,3 +11,16 @@ High      16059
 2026-11-28 15:57:42,778 [INFO] Added congestion target. Shape: (48187, 41)
 2026-11-28 15:57:42,778 [INFO] Feature engineering complete. Final shape: (48187, 41)
 2026-11-28 15:57:46,995 [INFO] Saved feature dataset to D:\AI.ML.Daata Science\GitHub\smart-city-traffic-capstone\part2_python\output\traffic_features.csv
+2026-12-04 15:26:36,493 [INFO] Starting feature engineering. Input shape: (48187, 9)
+2026-12-04 15:26:36,541 [INFO] Added time features. Shape: (48187, 19)
+2026-12-04 15:26:36,611 [INFO] Added weather features (11 one-hot columns). Shape: (48187, 36)
+2026-12-04 15:26:36,630 [INFO] Added scaled features. Shape: (48187, 39)
+2026-12-04 15:26:36,635 [INFO] Congestion thresholds: Low <= 2194.0 < Medium <= 4571.0 < High
+2026-12-04 15:26:36,644 [INFO] Congestion class counts:
+congestion_level
+Medium    16065
+Low       16063
+High      16059
+2026-12-04 15:26:36,644 [INFO] Added congestion target. Shape: (48187, 41)
+2026-12-04 15:26:36,645 [INFO] Feature engineering complete. Final shape: (48187, 41)
+2026-12-04 15:26:38,439 [INFO] Saved feature dataset to D:\AI.ML.Daata Science\GitHub\smart-city-traffic-capstone\part2_python\output\traffic_features.csv

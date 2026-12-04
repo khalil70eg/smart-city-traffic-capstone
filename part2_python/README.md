@@ -39,7 +39,7 @@ import each other by name (`from pipeline import ...`).
 | `output/traffic_features.csv` | Generated feature dataset. |
 | `output/traffic_cli_results.txt` | Saved console output from running every CLI command. |
 | `figures/` | Generated PNG charts. |
-| `*.log` | Log files written by each script. |
+| `logs/` | Log files written by each script. |
 
 ## 1. Data pipeline ([pipeline.py](pipeline.py))
 
@@ -75,7 +75,7 @@ Reads the raw CSV, runs the pipeline and adds:
 The thresholds are computed on the whole dataset. Fit them on the training split only when training a model,
 to avoid leakage.
 
-Logs: `feature_engineering.log` (INFO and above) and `feature_engineering_debug.log` (DEBUG only).
+Logs: `logs/feature_engineering.log` (INFO and above) and `logs/feature_engineering_debug.log` (DEBUG only).
 
 ## 3. Visualisations ([visullizations.py](visullizations.py))
 
@@ -90,7 +90,7 @@ Uses `output/traffic_features.csv` (builds it first if missing) and saves to `fi
 - `traffic_distribution.png`
 - `congestion_by_weather.png`
 
-Each figure carries a short written interpretation. Log: `visualizations.log`.
+Each figure carries a short written interpretation. Log: `logs/visualizations.log`.
 
 ## 4. Traffic analytics CLI ([traffic_cli.py](traffic_cli.py))
 
@@ -115,7 +115,7 @@ Reads `output/traffic_features.csv` (builds it first if missing).
 - Invalid input (malformed date, unknown weather condition, unknown command, non-numeric
   `--top`) is logged as a single **ERROR** line with no traceback, and the program exits with code `2`.
 - A date with no records logs a **WARNING** and exits with code `0`.
-- Logs go to stderr and `traffic_cli.log`. Query results go to stdout, so they can be redirected on their own:
+- Logs go to stderr and `logs/traffic_cli.log`. Query results go to stdout, so they can be redirected on their own:
 
 ```powershell
 python traffic_cli.py peaks --top 5 > peaks.txt

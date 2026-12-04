@@ -18,6 +18,8 @@ from feature_engineering import OUTPUT_PATH, run_feature_engineering
 
 BASE_DIR = Path(__file__).resolve().parent
 FIGURES_DIR = BASE_DIR / "figures"
+LOG_DIR = BASE_DIR / "logs"
+LOG_DIR.mkdir(exist_ok=True)
 CONGESTION_COLORS = {"Low": "#4daf4a", "Medium": "#ff7f00", "High": "#e41a1c"}
 MIN_WEATHER_ROWS = 100  # skip weather types too rare to compare reliably
 
@@ -32,7 +34,7 @@ if not logger.handlers:
     _formatter = logging.Formatter("%(asctime)s [%(levelname)s] %(message)s")
     _console_handler = logging.StreamHandler(sys.stdout)
     _console_handler.setFormatter(_formatter)
-    _file_handler = logging.FileHandler(BASE_DIR / "visualizations.log", encoding="utf-8")
+    _file_handler = logging.FileHandler(LOG_DIR / "visualizations.log", encoding="utf-8")
     _file_handler.setFormatter(_formatter)
     logger.addHandler(_console_handler)
     logger.addHandler(_file_handler)

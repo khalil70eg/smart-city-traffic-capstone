@@ -33,6 +33,8 @@ from typing import Optional
 import pandas as pd
 
 BASE_DIR = Path(__file__).resolve().parent
+LOG_DIR = BASE_DIR / "logs"
+LOG_DIR.mkdir(exist_ok=True)
 DATA_PATH = BASE_DIR / "output" / "traffic_features.csv"
 
 DATE_FORMATS = ("%Y-%m-%d", "%Y-%m-%d %H:%M", "%Y-%m-%d %H:%M:%S", "%Y-%m-%dT%H:%M")
@@ -44,7 +46,7 @@ logger.propagate = False
 if not logger.handlers:
     _formatter = logging.Formatter("%(asctime)s [%(levelname)s] %(message)s")
     for _handler in (logging.StreamHandler(sys.stderr),
-                     logging.FileHandler(BASE_DIR / "traffic_cli.log", encoding="utf-8")):
+                     logging.FileHandler(LOG_DIR / "traffic_cli.log", encoding="utf-8")):
         _handler.setFormatter(_formatter)
         logger.addHandler(_handler)
 

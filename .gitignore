@@ -57,7 +57,7 @@ cover/
 
 # Django stuff:
 *.log
-!part2_python/*.log
+!part2_python/logs/*.log
 !part3_machine_learning/logs/*.log
 local_settings.py
 db.sqlite3

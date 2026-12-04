@@ -45,3 +45,14 @@ holiday    48143
 2026-11-28 15:57:42,187 [WARNING] Removing 17 duplicate rows.
 2026-11-28 15:57:42,321 [WARNING] Replacing 10 outliers in column temp with median.
 2026-11-28 15:57:42,334 [WARNING] Replacing 1 outliers in column rain_1h with median.
+2026-12-04 15:26:35,808 [INFO] Loading data from D:\AI.ML.Daata Science\GitHub\smart-city-traffic-capstone\raw data\Metro_Interstate_Traffic_Volume.csv
+2026-12-04 15:26:36,065 [INFO] Data loaded successfully: 48204 rows, 9 columns.
+2026-12-04 15:26:36,081 [INFO] Missing values per column:
+holiday    48143
+2026-12-04 15:26:36,081 [INFO] All expected columns are present.
+2026-12-04 15:26:36,248 [WARNING] Column holiday could not be parsed as datetime.
+2026-12-04 15:26:36,258 [WARNING] Column weather_main could not be parsed as datetime.
+2026-12-04 15:26:36,267 [WARNING] Column weather_description could not be parsed as datetime.
+2026-12-04 15:26:36,386 [WARNING] Removing 17 duplicate rows.
+2026-12-04 15:26:36,453 [WARNING] Replacing 10 outliers in column temp with median.
+2026-12-04 15:26:36,460 [WARNING] Replacing 1 outliers in column rain_1h with median.

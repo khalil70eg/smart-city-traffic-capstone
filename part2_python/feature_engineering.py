@@ -32,6 +32,8 @@ from pipeline import (DATE_COLUMN, clean_data, impute_missing_by_month,
                       load_data, validate_schema)
 
 BASE_DIR = Path(__file__).resolve().parent
+LOG_DIR = BASE_DIR / "logs"
+LOG_DIR.mkdir(exist_ok=True)
 RAW_DATA_PATH = BASE_DIR.parent / "raw data" / "Metro_Interstate_Traffic_Volume.csv"
 OUTPUT_PATH = BASE_DIR / "output" / "traffic_features.csv"
 
@@ -55,11 +57,11 @@ if not logger.handlers:
     _console_handler.setLevel(logging.INFO)
     _console_handler.setFormatter(_formatter)
 
-    _info_file_handler = logging.FileHandler(BASE_DIR / "feature_engineering.log", encoding="utf-8")
+    _info_file_handler = logging.FileHandler(LOG_DIR / "feature_engineering.log", encoding="utf-8")
     _info_file_handler.setLevel(logging.INFO)
     _info_file_handler.setFormatter(_formatter)
 
-    _debug_file_handler = logging.FileHandler(BASE_DIR / "feature_engineering_debug.log", encoding="utf-8")
+    _debug_file_handler = logging.FileHandler(LOG_DIR / "feature_engineering_debug.log", encoding="utf-8")
     _debug_file_handler.setLevel(logging.DEBUG)
     _debug_file_handler.addFilter(lambda record: record.levelno == logging.DEBUG)
     _debug_file_handler.setFormatter(_formatter)
